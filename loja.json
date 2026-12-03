@@ -1,0 +1,135 @@
+{
+  "loja": {
+    "nome": "Cantinho dos Encantos",
+    "slogan": "",
+    "logo": "",
+    "banner": "",
+    "tema": "roxo",
+    "fonte": "arredondada",
+    "ramo": "papelaria",
+    "iconePadrao": "🎁",
+    "whatsapp": "",
+    "endereco": "",
+    "horario": "",
+    "instagram": "",
+    "rodape": "Imagens meramente ilustrativas. Preços sujeitos a alteração.",
+    "mostrarPrecos": true,
+    "pedidos": true,
+    "cartaz": {
+      "titulo1": "Destaques",
+      "titulo2": "Mais encantos",
+      "chamada": "NOVIDADES DA SEMANA"
+    }
+  },
+  "categorias": [
+    {
+      "nome": "Novidades",
+      "icone": "✨"
+    },
+    {
+      "nome": "Mais vendidos",
+      "icone": "🔥"
+    },
+    {
+      "nome": "Promoções",
+      "icone": "🏷️"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "ex1",
+      "nome": "Produto exemplo 1",
+      "categoria": "Novidades",
+      "descricao": "Edite ou exclua no painel de administração",
+      "preco": 29.9,
+      "precoAntigo": null,
+      "imagem": "",
+      "cartaz": "1"
+    },
+    {
+      "id": "ex2",
+      "nome": "Produto com variações",
+      "categoria": "Novidades",
+      "descricao": "Toque para ver: o cliente escolhe tamanho e cor antes de pedir",
+      "preco": 49.9,
+      "precoAntigo": null,
+      "imagem": "",
+      "cartaz": "1",
+      "opcoes": [
+        {
+          "nome": "Tamanho",
+          "valores": [
+            {
+              "nome": "P"
+            },
+            {
+              "nome": "M"
+            },
+            {
+              "nome": "G"
+            },
+            {
+              "nome": "GG",
+              "preco": 54.9
+            }
+          ]
+        },
+        {
+          "nome": "Cor",
+          "valores": [
+            {
+              "nome": "Branco"
+            },
+            {
+              "nome": "Preto"
+            },
+            {
+              "nome": "Rosa",
+              "esgotado": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "nome": "Produto exemplo 3",
+      "categoria": "Mais vendidos",
+      "descricao": "Tamanho, sabor, cor ou detalhes",
+      "preco": 15,
+      "precoAntigo": null,
+      "imagem": "",
+      "cartaz": "1"
+    },
+    {
+      "id": "ex4",
+      "nome": "Produto exemplo 4",
+      "categoria": "Mais vendidos",
+      "descricao": "",
+      "preco": 8.5,
+      "precoAntigo": null,
+      "imagem": "",
+      "cartaz": "2"
+    },
+    {
+      "id": "ex5",
+      "nome": "Produto em promoção",
+      "categoria": "Promoções",
+      "descricao": "Preço antigo aparece riscado",
+      "preco": 19.9,
+      "precoAntigo": 25.9,
+      "imagem": "",
+      "cartaz": "2"
+    },
+    {
+      "id": "ex6",
+      "nome": "Produto sem preço",
+      "categoria": "Promoções",
+      "descricao": "Sem preço aparece \"Consulte\"",
+      "preco": null,
+      "precoAntigo": null,
+      "imagem": "",
+      "cartaz": "2"
+    }
+  ]
+}
